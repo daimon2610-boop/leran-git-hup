@@ -1,1 +1,35 @@
 # leran-git-hup
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="my wed.css">
+</head>
+<body>
+    <!-- Logo Wed -->
+     <nav>
+       <div class="logo">
+         <a href="#"><img src="img.img/logo ฟาร์ม ตัวจริง.png" alt="" width="80px" height="80px" ></a>
+       </div>
+        <ul class="Menu">
+         <li href="#">Home</li>
+         <li href="#">About</li>
+         <li href="#">Shop</li>
+         <li href="#">Contact</li>
+     </ul>
+</body>
+     </nav>
+     <!-- Logo Wed End -->
+
+     <!-- banner -->
+      <dd class="banner">
+         <div class="banner-info">
+             <h3 >Welcom to Mantala Farm</h3>
+              <p>เว็บไซต์สำหรับขายจิ้งหรีดทอดสดๆจากฟาร์มคุณภาพจากอุดรมานำเสนอให้ลูกค้าได้ทานผ่านแพลตฟอมเว็ปไซต์</p>
+         </div>
+       </dd>
+
+</body>
+</html>
